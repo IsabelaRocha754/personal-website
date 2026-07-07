@@ -3,152 +3,167 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Isabela Martins Rocha</title>
+  <title>Isabela Martins Rocha | Portfolio</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <nav class="header">
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+        </ul>
+        <ul class="social-links">
+            <li><a href="https://github.com/IsabelaRocha754" target="_blank">GitHub</a></li>
+            <li><a href="#" target="_blank">LinkedIn</a></li>
+        </ul>
+    </nav>
+
     <div class="container">
-        <div class="header">
-            <ul>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Skills</a></li>
-                <li><a href="#">Education</a></li>
-            </ul>
-            <ul>
-                <li><a href="https://github.com/IsabelaRocha754">GitHub</a></li>
-                <li><a href="#">LinkedIn</a></li>
-            </ul>
-        </div>
-        <div class="summary">
+        <header class="summary">
             <h1>Isabela Martins Rocha</h1>
             <div class="subtitle">
-                <p>Electrical Engineering Student</p>
-                <p>Web Developer Enthusiast</p>
+                <p>Electrical Engineering Student @ **Unesp**</p>
+                <p class="tech-tag">Web Developer Enthusiast</p>
             </div>
-        </div>
-        <div class="about">
+        </header>
+
+        <section id="about" class="about">
             <h2>About Me</h2>
-            <div class="cards">
-                <div class="info-card">
-                    <p>I'm an Electrical Engineering student who enjoys building things with code. I spend most of my time developing projects that help me understand new concepts amd technologies, from web applications to electronics and embedded systems.</p>
+            <div class="about-grid">
+                <div class="info-card bio">
+                    <p>I'm an Electrical Engineering student who enjoys building things with code. I spend most of my time developing projects that help me understand new concepts and technologies, bridging the gap between hardware and software—from intuitive web applications to microcontrollers and embedded systems.</p>
                 </div>
-                <div class="info-card">
+                <div class="info-card quick-facts">
+                    <h3>Quick Details</h3>
                     <ul>
-                        <li>Education</li>
-                        <li>Location</li>
+                        <li><strong>Education:</strong> Bachelor in EE</li>
+                        <li><strong>Location:</strong> São Paulo, Brazil</li>
                     </ul>
                 </div>
             </div>
-        </div>
-        <div class="skills">
+        </section>
+
+        <section id="skills" class="skills">
             <h2>Skills</h2>
-            <div class="cards">
-                <ul>
+            <div class="cards grid-3">
+                <div class="skill-column">
                     <h4>Languages</h4>
-                    <li>JavaScript</li>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>C++</li>
-                    <li>Python</li>
-                </ul>
-                <ul>
-                    <h4>Tools</h4>
-                    <li>GitHub</li>
-                    <li>VSCode</li>
-                    <li>Arduido IDE</li>
-                    <li>TinkerCAD</li>
-                    <li>Proteus</li>
-                    <li>OverLeaf</li>
-                </ul>
-                <ul>
-                    <h4>Others</h4>
-                    <li>Responsive Design</li>
-                    <li>Object-Oriented Programming</li>
-                    <li>Microcontrollers</li>
-                    <li>Data Structures</li>
-                </ul>
-            </div>
-        </div>
-        <div class="code">
-            <h2>Code</h2>
-            <div class="cards">
-                <div class="code-card">
-                    <h4>CS50-Python</h4>
-                    <p>My solutions for the problem sets from CS50's introduction to programming course</p>
-                    <a href="https://github.com/IsabelaRocha754/cs50-python">View Repo</a>
+                    <ul>
+                        <li>JavaScript</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>C++</li>
+                        <li>Python</li>
+                    </ul>
+                </div>
+                <div class="skill-column">
+                    <h4>Tools & Hardware</h4>
+                    <ul>
+                        <li>GitHub</li>
+                        <li>VSCode</li>
+                        <li>Arduino IDE</li>
+                        <li>TinkerCAD / Proteus</li>
+                        <li>Overleaf</li>
+                    </ul>
+                </div>
+                <div class="skill-column">
+                    <h4>Concepts</h4>
+                    <ul>
+                        <li>Responsive Design</li>
+                        <li>Object-Oriented Programming</li>
+                        <li>Microcontrollers & IoT</li>
+                        <li>Data Structures</li>
+                    </ul>
                 </div>
             </div>
-        </div>
-        <div class="projects">
+        </section>
+
+        <section class="code">
+            <h2>Featured Coursework</h2>
+            <div class="code-card">
+                <div class="code-header">
+                    <h4>CS50-Python</h4>
+                    <span class="badge">Harvard CS50</span>
+                </div>
+                <p>My curated solutions for the rigorous problem sets from CS50's Introduction to Programming with Python course.</p>
+                <a href="https://github.com/IsabelaRocha754/cs50-python" target="_blank" class="btn-secondary">View Repository →</a>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
             <h2>Projects</h2>
-            <div class="cards">
+            <div class="cards grid-2">
                 <div class="project-card">
                     <h4>Library</h4>
-                    <p>About</p>
-                    <ul>
-                        <li><div class="js"></div>JavaScript</li>
-                        <li><div class="css"></div>CSS</li>
-                        <li><div class="html"></div>HTML</li>
+                    <p>A dynamic web application to track and manage personal book collections, focusing on DOM manipulation and local storage persistence.</p>
+                    <ul class="lang-tags">
+                        <li><span class="dot js"></span>JavaScript</li>
+                        <li><span class="dot html"></span>HTML</li>
+                        <li><span class="dot css"></span>CSS</li>
                     </ul>
                 </div>
                 <div class="project-card">
                     <h4>Etch-a-Sketch</h4>
-                    <p>About</p>
-                    <ul>
-                        <li><div class="js"></div>JavaScript</li>
-                        <li><div class="css"></div>CSS</li>
-                        <li><div class="html"></div>HTML</li>
+                    <p>An interactive browser-based sketching pad built using vanilla grid layouts and dynamic mouse event handlers.</p>
+                    <ul class="lang-tags">
+                        <li><span class="dot js"></span>JavaScript</li>
+                        <li><span class="dot html"></span>HTML</li>
+                        <li><span class="dot css"></span>CSS</li>
                     </ul>
                 </div>
                 <div class="project-card">
                     <h4>Smart Traffic Light</h4>
-                    <p>This was developed as a college assigment with two classmates</p>
-                    <ul>
-                        <li><div class="cpp"></div>C++</li>
+                    <p>An embedded systems college project simulating traffic behavior using real-time sensors, logic states, and low-latency performance.</p>
+                    <ul class="lang-tags">
+                        <li><span class="dot cpp"></span>C++</li>
                     </ul>
                 </div>
                 <div class="project-card">
                     <h4>Tic-Tac-Toe</h4>
-                    <p>About</p>
-                    <ul>
-                        <li><div class="js"></div>JavaScript</li>
-                        <li><div class="css"></div>CSS</li>
-                        <li><div class="html"></div>html</li>
+                    <p>A sleek, lightweight implementation of the classic game utilizing modules and factory functions to practice clean architecture.</p>
+                    <ul class="lang-tags">
+                        <li><span class="dot js"></span>JavaScript</li>
+                        <li><span class="dot html"></span>HTML</li>
+                        <li><span class="dot css"></span>CSS</li>
                     </ul>
                 </div>
             </div>
-        </div>
-        <div class="education">
-            <h2>Education</h2>
-            <div class="cards">
+        </section>
+
+        <section id="education" class="education">
+            <h2>Education & Certifications</h2>
+            <div class="cards grid-2">
                 <div class="ed-card">
-                    <ul>
-                        <h4>Bachelor in Electrical Engineering</h4>
-                        <li>Universidade Estadual Paulista (Unesp)</li>
-                        <li>2024 - In Progress</li>
-                    </ul>
+                    <span class="date">2024 - Present</span>
+                    <h4>Bachelor in Electrical Engineering</h4>
+                    <p class="school">Universidade Estadual Paulista (Unesp)</p>
                 </div>
                 <div class="ed-card">
-                    <h3>Certifications</h3>
-                    <ul>
-                        <h4>Foundations Course</h4>
-                        <li>The Odin Project</li>
-                        <li>2026</li>
-                    </ul>
+                    <span class="date">2026</span>
+                    <h4>Foundations Course</h4>
+                    <p class="school">The Odin Project</p>
                 </div>
             </div>
-        </div>
-        <div class="contact">
-            <h3>Contact</h3>
-            <ul>
-                <li><a href="#">GitHub</a></li>
-                <li><a href="#">LinkedIn</a></li>
-                <li>Email</li>
-            </ul>
-        </div>
-        <div class="footer">
-            <p>@ 2026 Isabela Martins Rocha</p>
-        </div>
+        </section>
+
+        <section class="contact">
+            <h3>Let's collaborate</h3>
+            <p>I'm always open to discussing new opportunities, internship positions, or hardware/software projects.</p>
+            <div class="contact-buttons">
+                <a href="#" class="btn-primary">LinkedIn</a>
+                <a href="https://github.com/IsabelaRocha754" target="_blank" class="btn-outline">GitHub</a>
+                <a href="mailto:your.email@domain.com" class="btn-outline">Email Me</a>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>&copy; 2026 Isabela Martins Rocha. Built with code and curiosity.</p>
+        </footer>
     </div>
 </body>
 </html>
