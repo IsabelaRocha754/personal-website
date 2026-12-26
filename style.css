@@ -339,6 +339,8 @@ h4 { font-family: var(--font-display); font-size: 1.15rem; margin: 0 0 0.75rem 0
 .css { background-color: #8b6cf5; }
 .html { background-color: #e8622c; }
 .cpp { background-color: #2b8ed6; }
+.python { background-color: #3572a5; }
+.sql { background-color: #e38c00; }
  
 /*Education Section*/
 .ed-card .date {
